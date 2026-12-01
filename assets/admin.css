@@ -1,0 +1,372 @@
+.wrap.riotcf-admin {
+	--riotcf-admin-accent: #9b304b;
+	--riotcf-admin-accent-hover: #78223a;
+	--riotcf-admin-edge: #e5dce1;
+	--riotcf-admin-ink: #281e24;
+	--riotcf-admin-muted: #665960;
+	max-width: 1320px;
+	margin-block-start: 24px;
+	color: var(--riotcf-admin-ink);
+}
+
+.riotcf-admin [hidden] {
+	display: none !important;
+}
+
+.riotcf-admin :focus-visible {
+	outline: 2px solid var(--riotcf-admin-accent);
+	outline-offset: 3px;
+}
+
+.riotcf-admin-card {
+	box-sizing: border-box;
+	min-width: 0;
+	margin: 0 0 14px;
+	padding: clamp(15px, 2vw, 23px);
+	border: 1px solid var(--riotcf-admin-edge);
+	border-radius: 13px;
+	background: #fff;
+	box-shadow: 0 3px 9px #42263308;
+}
+
+.riotcf-admin-card > h2 {
+	margin: 0 0 12px;
+	color: var(--riotcf-admin-ink);
+	font-size: 22px;
+	font-weight: 730;
+	letter-spacing: -.03em;
+	line-height: 1.15;
+}
+
+.riotcf-admin-card .description {
+	color: var(--riotcf-admin-muted);
+}
+
+.riotcf-admin-card :is(input[type="text"], input[type="email"], input:not([type]), select, textarea) {
+	box-sizing: border-box;
+	max-width: 100%;
+	min-height: 36px;
+	border-color: #cbbbc5;
+	border-radius: 7px;
+}
+
+.riotcf-admin-editor-aside :is(.regular-text, .large-text) {
+	width: 100%;
+}
+
+.riotcf-admin .button-primary {
+	border-color: var(--riotcf-admin-accent);
+	background: var(--riotcf-admin-accent);
+}
+
+.riotcf-admin .button-primary:is(:hover, :focus, :active) {
+	border-color: var(--riotcf-admin-accent-hover);
+	background: var(--riotcf-admin-accent-hover);
+}
+
+.riotcf-admin .submit {
+	margin: 16px 0 0;
+	padding: 0;
+}
+
+.riotcf-admin-editor {
+	display: grid;
+	grid-template-columns: minmax(0, 1.75fr) minmax(280px, 1fr);
+	align-items: start;
+	gap: 14px;
+}
+
+.riotcf-admin-form-name {
+	margin-bottom: 16px;
+}
+
+.riotcf-admin-empty {
+	margin: 0;
+}
+
+.riotcf-admin-control {
+	margin-top: 14px;
+}
+
+.riotcf-admin-label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+}
+
+.riotcf-admin-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.riotcf-admin-field {
+	min-inline-size: 0;
+	margin: 0 0 12px;
+	padding: 12px;
+	border: 1px solid var(--riotcf-admin-edge);
+	border-radius: 8px;
+}
+
+.riotcf-admin-field legend {
+	padding: 0 4px;
+	color: var(--riotcf-admin-muted);
+	font-weight: 600;
+}
+
+.riotcf-admin-field-controls {
+	display: grid;
+	grid-template-columns: minmax(100px, 1fr) minmax(105px, .65fr) auto auto;
+	align-items: end;
+	gap: 12px;
+}
+
+.riotcf-admin-field-controls [type="text"],
+.riotcf-admin-field-controls select {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+}
+
+.riotcf-admin-required {
+	align-self: end;
+	padding-bottom: 6px;
+}
+
+.riotcf-admin-field-actions {
+	min-width: 0;
+}
+
+.riotcf-admin-modes {
+	display: grid;
+	min-inline-size: 0;
+	gap: 8px;
+}
+
+.riotcf-admin-modes label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 24px;
+	padding: 7px 10px;
+	border: 1px solid var(--riotcf-admin-edge);
+	border-radius: 7px;
+	font-weight: 600;
+}
+
+.riotcf-admin-modes label:has(input:checked) {
+	border-color: var(--riotcf-admin-accent);
+	background: #faedf2;
+}
+
+.riotcf-admin-modes input {
+	flex: 0 0 auto;
+	margin: 0;
+}
+
+.riotcf-admin-required input:checked,
+.riotcf-admin-modes input:checked {
+	--wp-admin-theme-color: var(--riotcf-admin-accent);
+}
+
+.riotcf-admin-filter {
+	margin: 0 0 14px;
+}
+
+.riotcf-admin-table {
+	overflow-x: auto;
+}
+
+.riotcf-admin-list {
+	min-width: 490px;
+	border-color: var(--riotcf-admin-edge);
+	overflow-wrap: anywhere;
+}
+
+.riotcf-admin-list :is(th, td) {
+	padding: 11px 10px;
+}
+
+.riotcf-admin-delivery {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 99px;
+	background: #f2edf1;
+	color: #5a4a55;
+	font-weight: 650;
+}
+
+.riotcf-admin-delivery[data-state="sent"] {
+	background: #e8f4eb;
+	color: #295b3b;
+}
+
+.riotcf-admin-delivery[data-state="pending"] {
+	background: #fff2d8;
+	color: #735018;
+}
+
+.riotcf-admin-delivery[data-state="failed"] {
+	background: #fbeaf0;
+	color: #912c41;
+}
+
+.riotcf-admin-message dt {
+	font-weight: 600;
+}
+
+.riotcf-admin-message dd {
+	max-width: 80ch;
+	margin: 4px 0 16px;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.riotcf-admin-message dd:last-child {
+	margin-bottom: 0;
+}
+
+.riotcf-admin-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.riotcf-admin-pagination .page-numbers {
+	padding: 3px 5px;
+}
+
+@media (max-width: 1260px) {
+	.riotcf-admin-field-controls {
+		grid-template-columns: minmax(0, 1fr) minmax(105px, .7fr);
+	}
+}
+
+@media (max-width: 1000px) {
+	.riotcf-admin-editor {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
+	}
+}
+
+@media (max-width: 480px) {
+	.riotcf-admin-card {
+		padding: 12px;
+	}
+
+	.riotcf-admin-field-controls {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* Shared riotrequest header from Riot Comments and Riot Subscribes. */
+.riotcf-admin.riot-suite-admin .riot-suite-hero {
+	box-sizing: border-box;
+	clear: both;
+	position: relative;
+	isolation: isolate;
+	display: flex;
+	align-items: end;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 18px 22px;
+	margin: 0 0 18px;
+	padding: clamp(22px, 3.2vw, 42px);
+	border: 1px solid #612b45;
+	border-radius: 17px;
+	background: radial-gradient(ellipse at 90% 0%, #5d2446 0%, transparent 62%), #261b27;
+	box-shadow: inset 0 3px #e57a9a, 0 5px 16px #261b2715;
+	color: #fffbfa;
+}
+
+.riotcf-admin .riot-suite-hero::before {
+	position: absolute;
+	z-index: -1;
+	inset: 0 0 0 38%;
+	border-radius: inherit;
+	content: "";
+	background: repeating-linear-gradient(135deg, transparent 0 28px, #ecb1ce25 29px, transparent 30px 42px);
+	mask-image: linear-gradient(90deg, transparent, #000);
+	pointer-events: none;
+}
+
+.riotcf-admin .riot-suite-hero-copy {
+	flex: 1 1 440px;
+	min-width: 0;
+}
+
+.riotcf-admin.riot-suite-admin .riot-suite-hero h1 {
+	margin: 8px 0 0;
+	padding: 0;
+	color: #fffbfa;
+	font-size: clamp(35px, 4.5vw, 56px);
+	font-weight: 750;
+	letter-spacing: -.055em;
+	line-height: 1.02;
+	overflow-wrap: anywhere;
+}
+
+.riotcf-admin.riot-suite-admin .riot-suite-hero p {
+	margin: 10px 0 0;
+	color: #f0d2df;
+	font-size: 15px;
+	line-height: 1.45;
+	overflow-wrap: anywhere;
+}
+
+.riotcf-admin .riot-suite-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: #ffb9ce;
+	font-size: 13px;
+	font-weight: 740;
+	letter-spacing: .035em;
+}
+
+.riotcf-admin .riot-suite-brand .dashicons {
+	width: 17px;
+	height: 17px;
+	font-size: 17px;
+}
+
+.riotcf-admin .riot-suite-hero-aside {
+	display: grid;
+	gap: 9px;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.riotcf-admin .riot-suite-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+}
+
+.riotcf-admin.riot-suite-admin .riot-suite-hero-action {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	min-height: 35px;
+	padding: 0 11px;
+	border: 1px solid #b986a4a8;
+	border-radius: 8px;
+	background: #25162670;
+	color: #fff;
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.riotcf-admin.riot-suite-admin .riot-suite-hero-action:hover {
+	border-color: #ffb9ce;
+	background: #5d2446;
+	color: #fff;
+}
+
+.riotcf-admin.riot-suite-admin .riot-suite-hero-action:focus-visible {
+	outline: 2px solid #ffb9ce;
+	outline-offset: 2px;
+}

@@ -1,0 +1,119 @@
+.riotcf__form {
+	display: grid;
+	gap: 1rem;
+}
+
+.riotcf__field {
+	display: grid;
+	gap: 0.25rem;
+}
+
+.riotcf__field label {
+	font-weight: 600;
+}
+
+.riotcf__checkbox {
+	display: flex;
+	align-items: baseline;
+	gap: 0.5rem;
+}
+
+.riotcf__field input:not([type="checkbox"]),
+.riotcf__field select,
+.riotcf__field textarea {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.55em 0.75em;
+	font: inherit;
+}
+
+.riotcf__field textarea {
+	resize: vertical;
+}
+
+.riotcf__field [aria-invalid="true"] {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.riotcf__status:not(:empty) {
+	padding: 0.75rem 1rem;
+	border: 1px solid currentColor;
+	border-inline-start-width: 0.3rem;
+}
+
+.riotcf__status:empty {
+	margin: 0;
+}
+
+.riotcf__error:empty {
+	display: none;
+}
+
+.riotcf__error {
+	font-size: 0.9em;
+	font-weight: 600;
+}
+
+.riotcf__submit {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	justify-self: start;
+	min-block-size: 48px;
+	min-inline-size: min(8.5rem, 100%);
+	max-inline-size: 100%;
+	padding: 0.7em 1.25em;
+	border: 1px solid #b65c7d;
+	border-radius: 0.25rem;
+	background: #8d1641;
+	color: #fff;
+	font: inherit;
+	font-weight: 700;
+	line-height: 1.25;
+	text-align: center;
+	cursor: pointer;
+}
+
+.riotcf__submit:hover:not(:disabled) {
+	filter: brightness(0.96);
+}
+
+.riotcf__submit:active:not(:disabled) {
+	filter: brightness(0.92);
+	transform: translateY(1px);
+}
+
+.riotcf__submit:focus-visible {
+	outline: 2px solid #24151c;
+	outline-offset: 3px;
+	box-shadow: 0 0 0 3px #fff;
+}
+
+.riotcf__submit:disabled {
+	opacity: 0.65;
+	cursor: wait;
+}
+
+.riotcf__trap {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.riotcf-response {
+	color-scheme: light dark;
+	margin: 0;
+	background: Canvas;
+	color: CanvasText;
+	font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.riotcf-response__main {
+	width: min(100% - 2rem, 42rem);
+	margin: 3rem auto;
+}
